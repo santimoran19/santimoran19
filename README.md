@@ -16,7 +16,7 @@
 
 I'm a **final-year Systems Analysis student** in Córdoba, Argentina, graduating in **February 2027**.
 
-Alongside my studies I've spent **3+ years in the IT department of the Argentine Army's 2nd Division**, managing infrastructure for 200+ users: LAN administration, Windows Server with Active Directory, DNS and domain services, and hardware diagnostics. That's where I learned to debug under pressure, with real people waiting on the other side.
+Alongside my studies I've spent **3+ years in the IT department of the Argentine Army's 2nd Division Command**: user support, hardware maintenance, installing and restoring software, LAN networks, IP configuration, and DNS and domains. That's where I learned to debug under pressure, with real people waiting on the other side.
 
 I build software too — mostly full stack, with React, Next.js, TypeScript, Node.js and .NET. The combination is the point: **I resolve the incidents and I build the tools that prevent them.**
 
@@ -50,7 +50,6 @@ I build software too — mostly full stack, with React, Next.js, TypeScript, Nod
 
 **Infrastructure & Tools**
 
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
@@ -65,8 +64,8 @@ I build software too — mostly full stack, with React, Next.js, TypeScript, Nod
 | 📦 **InventarioPro** | .NET 9 · PostgreSQL · Next.js · TS | Full-stack inventory system: immutable stock ledger, optimistic concurrency, JWT + roles, audit trail | [Repo](https://github.com/santimoran19/inventario-pro) |
 | 🥗 **Banquete** | React · Vite · Tailwind · Supabase · PWA | Multi-user nutrition & pantry PWA: stock tracking, recipes from your pantry, weekly plan, calorie diary and AI assistant | [Live](https://mibanquete.vercel.app/) |
 | 🎾 **Pádel & Gol** | Node.js · Express 5 · PostgreSQL · JWT | Sports court booking REST API with JWT + bcrypt auth and MVC architecture | [Repo](https://github.com/santimoran19/PryMor-n-Fakiani) |
-| 📅 **SaaS — Booking Platform** | Next.js · Supabase · Tailwind · TS | Admin dashboard with interactive calendar and real-time no-overlap logic | [Repo](https://github.com/santimoran19/MVP-SaaS) · [Live](https://saas-moran.vercel.app/) |
-| 🛒 **E-commerce** | Next.js · TypeScript · React | Storefront with product filtering and persistent cart | [Repo](https://github.com/santimoran19/ecommerce_avanced) · [Live](https://ecommercepro-moran.vercel.app/) |
+| 📅 **TurnoApp — Booking Platform** | React · Vite · Supabase · Tailwind | Four-step booking that only offers free slots, plus an admin panel with a weekly calendar; the database blocks double-booking | [Repo](https://github.com/santimoran19/MVP-SaaS) · [Live](https://saas-moran.vercel.app/) |
+| 🛒 **EcommercePro** | Next.js · TypeScript · PostgreSQL · Mercado Pago | Full store with email-verified accounts, Mercado Pago checkout confirmed by webhook, reviews and an admin panel | [Repo](https://github.com/santimoran19/ecommerce_avanced) · [Live](https://ecommercepro-moran.vercel.app/) |
 | 🪖 **Army Recruitment Landing** | HTML · CSS · JS | Mobile-first institutional landing page for the Córdoba Division | [Repo](https://github.com/santimoran19/LP-Ejercito) · [Live](https://reclutamientocordoba.vercel.app/) |
 
 ---
